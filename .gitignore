@@ -1,7 +1,26 @@
+# Variables de entorno y secretos
+.env*
+*.pem
+*.key
+credentials.json
+service-account.json
+
+# Dependencias y builds
 node_modules/
-.DS_Store
-.env
 dist/
 build/
 .tempmediaStorage/
+temp/
+tmp/
+
+# Archivos de sistema y editores
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Otros
 browser/
+recording/
+artifacts/
+.gemini/
